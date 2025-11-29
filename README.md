@@ -17,6 +17,7 @@ As well as to learn classical practices of *data engineering*
 ### 1) COMPUTE
 - dbt for classical SQL operations
 - pyspark for specific operations
+- AWS lambda
 
 ### 2) STORAGE
 - s3 for datalake
@@ -37,12 +38,12 @@ As well as to learn classical practices of *data engineering*
 ### 5) INFRASTRUCTURE
 - docker
 - terraform
-- CI/CD with containers
+- CI/CD with containers and a DockerFile
 
 
 ## B. Prio 2
 
-- Kafka
-
+### 1) Stream processing
+- Pulsar
 - Flink
 
